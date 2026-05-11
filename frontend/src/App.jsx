@@ -9,6 +9,7 @@ import Dashboard from './pages/Dashboard'
 import Businesses from './pages/Businesses'
 import PostGenerator from './pages/PostGenerator'
 import Products from './pages/Products'
+import Orders from './pages/Orders'
 
 // Components
 import Layout from './components/Layout'
@@ -37,6 +38,7 @@ function App() {
           <Route path="businesses" element={<Businesses />} />
           <Route path="posts" element={<PostGenerator />} />
           <Route path="products" element={<Products />} />
+          <Route path="orders" element={<Orders />} />
         </Route>
       </Routes>
     </Router>

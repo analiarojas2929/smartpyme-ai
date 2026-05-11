@@ -4,6 +4,7 @@ import {
   Store, 
   FileText, 
   Package, 
+  ShoppingBag,
   LogOut,
   Sparkles 
 } from 'lucide-react'
@@ -23,6 +24,7 @@ export default function Layout() {
     { path: '/businesses', icon: Store, label: 'Mis Negocios' },
     { path: '/posts', icon: Sparkles, label: 'Generar Posts' },
     { path: '/products', icon: Package, label: 'Productos' },
+    { path: '/orders', icon: ShoppingBag, label: 'Pedidos' },
   ]
 
   return (

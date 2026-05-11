@@ -48,4 +48,5 @@ class Business(Base):
     # Relaciones
     owner = relationship("User", back_populates="businesses")
     posts = relationship("Post", back_populates="business", cascade="all, delete-orphan")
+    orders = relationship("Order", back_populates="business", cascade="all, delete-orphan")
     products = relationship("Product", back_populates="business", cascade="all, delete-orphan")

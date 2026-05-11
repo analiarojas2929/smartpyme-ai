@@ -84,3 +84,25 @@ export const productService = {
     await api.delete(`/api/products/${id}`)
   }
 }
+
+export const orderService = {
+  async getByBusiness(businessId, statusFilter = '') {
+    const params = statusFilter ? `?status_filter=${statusFilter}` : ''
+    const response = await api.get(`/api/orders/business/${businessId}${params}`)
+    return response.data
+  },
+
+  async create(orderData) {
+    const response = await api.post('/api/orders/', orderData)
+    return response.data
+  },
+
+  async updateStatus(id, status) {
+    const response = await api.patch(`/api/orders/${id}`, { status })
+    return response.data
+  },
+
+  async delete(id) {
+    await api.delete(`/api/orders/${id}`)
+  }
+}

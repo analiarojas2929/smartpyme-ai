@@ -3,7 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.core.config import settings
 from app.db.session import engine, Base
-from app.api import auth, businesses, posts, products
+from app.models import user, business, post, product, order  # noqa: importar modelos para crear tablas
+from app.api import auth, businesses, posts, products, orders
 
 # Crear tablas en la base de datos
 Base.metadata.create_all(bind=engine)
@@ -31,6 +32,7 @@ app.include_router(auth.router, prefix="/api/auth", tags=["Autenticación"])
 app.include_router(businesses.router, prefix="/api/businesses", tags=["Negocios"])
 app.include_router(posts.router, prefix="/api/posts", tags=["Posts"])
 app.include_router(products.router, prefix="/api/products", tags=["Productos"])
+app.include_router(orders.router, prefix="/api/orders", tags=["Pedidos"])
 
 
 @app.get("/")
