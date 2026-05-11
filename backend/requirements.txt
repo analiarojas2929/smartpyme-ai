@@ -1,0 +1,33 @@
+# FastAPI y servidor
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-multipart==0.0.12
+
+# Base de datos
+sqlalchemy==2.0.35
+psycopg==3.3.4
+psycopg-binary==3.3.4
+alembic==1.13.3
+
+# Autenticación y seguridad
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+pydantic[email]==2.10.5
+pydantic-settings==2.1.0
+
+# IA y ML
+openai==1.12.0
+google-generativeai==0.4.0
+pillow==11.0.0
+numpy==1.26.4
+pandas==2.2.0
+scikit-learn==1.4.0
+
+# Utilidades
+httpx==0.27.0
+aiofiles==23.2.1
+python-dateutil==2.8.2
+
+# CORS
+fastapi-cors==0.0.6
